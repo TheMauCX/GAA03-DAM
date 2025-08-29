@@ -1,0 +1,23 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.MiAppOrganizador" parent="Theme.Material3.DayNight">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryDark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="colorSecondaryVariant">@color/colorSecondaryDark</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        <item name="android:navigationBarColor">@color/black</item>
+    </style>
+
+    <style name="Theme.MiAppOrganizador" parent="Base.Theme.MiAppOrganizador">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <!-- Agrega estos estilos faltantes -->
+    <style name="Theme.MiAppOrganizador.AppBarOverlay" parent="ThemeOverlay.Material3.Dark.ActionBar"/>
+
+    <style name="Theme.MiAppOrganizador.PopupOverlay" parent="ThemeOverlay.Material3.Light"/>
+</resources>

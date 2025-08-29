@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">MiAppOrganizador</string>
+
+    <!-- Navigation Drawer -->
+    <string name="menu_inicio">Inicio</string>
+    <string name="menu_agenda">Agenda</string>
+    <string name="menu_configuracion">Configuración</string>
+
+    <!-- Toolbar -->
+    <string name="action_search">Buscar</string>
+    <string name="action_about">Acerca de</string>
+
+    <!-- Fragments -->
+    <string name="title_inicio">Inicio</string>
+    <string name="title_agenda">Agenda</string>
+    <string name="title_configuracion">Configuración</string>
+
+    <!-- Pestañas de Agenda -->
+    <string name="tab_pendientes">Pendientes</string>
+    <string name="tab_en_progreso">En progreso</string>
+    <string name="tab_completadas">Completadas</string>
+
+    <!-- Configuración -->
+    <string name="config_notificaciones">Notificaciones</string>
+    <string name="config_tema_oscuro">Tema oscuro</string>
+    <string name="config_idioma">Idioma</string>
+    <string name="button_guardar">Guardar configuración</string>
+    <string name="button_acerca_de">Acerca de</string>
+</resources>
